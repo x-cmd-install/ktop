@@ -14,11 +14,11 @@ x install ktop
 
 ## Code insight
 
-Total: **48,712** lines of code across **203** files in the top 5 languages.
+Total: **48,929** lines of code across **204** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 46,257 | 3,472 | 6,125 | 180 |
+| Go | 46,474 | 3,475 | 6,151 | 181 |
 | Sh | 1,309 | 70 | 66 | 7 |
 | Yaml | 980 | 58 | 22 | 14 |
 | Html | 110 | 0 | 13 | 1 |
@@ -32,8 +32,8 @@ Total: **48,712** lines of code across **203** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.7.9` (2026-11-26)
-- **Last commit**: 2026-11-25
+- **Latest**: `v0.7.10` (2026-11-28)
+- **Last commit**: 2026-11-27
 - **Assets in release**: 17
 
 ## Popularity
@@ -42,40 +42,40 @@ Total: **48,712** lines of code across **203** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 75 · **Open PRs**: 0 · **Closed issues**: 90 · **Open issues**: 8 · **Commits**: 208
+- **Releases**: 26 · **Merged PRs**: 75 · **Open PRs**: 0 · **Closed issues**: 90 · **Open issues**: 8 · **Commits**: 209
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 13 | 3 | 0 | 18 | 3 | 75 |
-| last60d | 2026-09-29 | 13 | 3 | 0 | 18 | 3 | 75 |
-| 90d | 2026-08-30 | 13 | 3 | 0 | 18 | 3 | 75 |
-| last180d | 2026-06-01 | 13 | 4 | 0 | 18 | 3 | 76 |
-| 360d | 2025-12-03 | 17 | 26 | 0 | 42 | 4 | 97 |
-| last720d | 2024-12-08 | 19 | 57 | 0 | 66 | 4 | 133 |
+| 30d | 2026-10-30 | 14 | 3 | 0 | 18 | 3 | 66 |
+| last60d | 2026-09-30 | 14 | 3 | 0 | 18 | 3 | 76 |
+| 90d | 2026-08-31 | 14 | 3 | 0 | 18 | 3 | 76 |
+| last180d | 2026-06-02 | 14 | 4 | 0 | 18 | 3 | 77 |
+| 360d | 2025-12-04 | 18 | 26 | 0 | 42 | 4 | 95 |
+| last720d | 2024-12-09 | 20 | 57 | 0 | 66 | 4 | 134 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/checksums.txt) | 1.6 KiB | `other` |
-| [ktop_v0.7.9_darwin_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/ktop_v0.7.9_darwin_amd64.tar.gz) | 11.6 MiB | `native/darwin/x64` |
-| [ktop_v0.7.9_darwin_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/ktop_v0.7.9_darwin_arm64.tar.gz) | 10.5 MiB | `native/darwin/arm64` |
-| [ktop_v0.7.9_linux_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/ktop_v0.7.9_linux_amd64.tar.gz) | 11.3 MiB | `native/linux/x64` |
-| [ktop_v0.7.9_linux_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/ktop_v0.7.9_linux_arm64.tar.gz) | 9.9 MiB | `native/linux/arm64` |
-| [ktop_v0.7.9_linux_armv7.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/ktop_v0.7.9_linux_armv7.tar.gz) | 10.7 MiB | `native/linux/arm` |
-| [ktop_v0.7.9_linux_riscv64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/ktop_v0.7.9_linux_riscv64.tar.gz) | 10.5 MiB | `native/linux/riscv64` |
-| [ktop_v0.7.9_windows_amd64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/ktop_v0.7.9_windows_amd64.zip) | 11.5 MiB | `native/win/x64` |
-| [ktop_v0.7.9_windows_arm64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/ktop_v0.7.9_windows_arm64.zip) | 10.0 MiB | `native/win/arm64` |
-| [kubectl-ktop_v0.7.9_darwin_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_darwin_amd64.tar.gz) | 11.6 MiB | `native/darwin/x64` |
-| [kubectl-ktop_v0.7.9_darwin_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_darwin_arm64.tar.gz) | 10.5 MiB | `native/darwin/arm64` |
-| [kubectl-ktop_v0.7.9_linux_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_linux_amd64.tar.gz) | 11.3 MiB | `native/linux/x64` |
-| [kubectl-ktop_v0.7.9_linux_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_linux_arm64.tar.gz) | 9.9 MiB | `native/linux/arm64` |
-| [kubectl-ktop_v0.7.9_linux_armv7.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_linux_armv7.tar.gz) | 10.7 MiB | `native/linux/arm` |
-| [kubectl-ktop_v0.7.9_linux_riscv64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_linux_riscv64.tar.gz) | 10.5 MiB | `native/linux/riscv64` |
-| [kubectl-ktop_v0.7.9_windows_amd64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_windows_amd64.zip) | 11.5 MiB | `native/win/x64` |
-| [kubectl-ktop_v0.7.9_windows_arm64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_windows_arm64.zip) | 10.0 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/checksums.txt) | 1.6 KiB | `other` |
+| [ktop_v0.7.10_darwin_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_darwin_amd64.tar.gz) | 11.6 MiB | `native/darwin/x64` |
+| [ktop_v0.7.10_darwin_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_darwin_arm64.tar.gz) | 10.5 MiB | `native/darwin/arm64` |
+| [ktop_v0.7.10_linux_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_linux_amd64.tar.gz) | 11.3 MiB | `native/linux/x64` |
+| [ktop_v0.7.10_linux_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_linux_arm64.tar.gz) | 9.9 MiB | `native/linux/arm64` |
+| [ktop_v0.7.10_linux_armv7.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_linux_armv7.tar.gz) | 10.7 MiB | `native/linux/arm` |
+| [ktop_v0.7.10_linux_riscv64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_linux_riscv64.tar.gz) | 10.5 MiB | `native/linux/riscv64` |
+| [ktop_v0.7.10_windows_amd64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_windows_amd64.zip) | 11.5 MiB | `native/win/x64` |
+| [ktop_v0.7.10_windows_arm64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_windows_arm64.zip) | 10.0 MiB | `native/win/arm64` |
+| [kubectl-ktop_v0.7.10_darwin_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_darwin_amd64.tar.gz) | 11.6 MiB | `native/darwin/x64` |
+| [kubectl-ktop_v0.7.10_darwin_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_darwin_arm64.tar.gz) | 10.5 MiB | `native/darwin/arm64` |
+| [kubectl-ktop_v0.7.10_linux_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_amd64.tar.gz) | 11.3 MiB | `native/linux/x64` |
+| [kubectl-ktop_v0.7.10_linux_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_arm64.tar.gz) | 9.9 MiB | `native/linux/arm64` |
+| [kubectl-ktop_v0.7.10_linux_armv7.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_armv7.tar.gz) | 10.7 MiB | `native/linux/arm` |
+| [kubectl-ktop_v0.7.10_linux_riscv64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_riscv64.tar.gz) | 10.5 MiB | `native/linux/riscv64` |
+| [kubectl-ktop_v0.7.10_windows_amd64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_windows_amd64.zip) | 11.5 MiB | `native/win/x64` |
+| [kubectl-ktop_v0.7.10_windows_arm64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_windows_arm64.zip) | 10.0 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for ktop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:56:33Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:42:24Z._
