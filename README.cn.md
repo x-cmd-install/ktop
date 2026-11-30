@@ -14,15 +14,15 @@ x install ktop
 
 ## 代码洞察
 
-合计: **48,929** 行代码（覆盖前 5 种语言、共 **204** 个文件）。
+合计: **53,293** 行代码（覆盖前 5 种语言、共 **213** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 46,474 | 3,475 | 6,151 | 181 |
+| Go | 50,526 | 3,533 | 6,506 | 186 |
 | Sh | 1,309 | 70 | 66 | 7 |
 | Yaml | 980 | 58 | 22 | 14 |
+| Svg | 313 | 14 | 51 | 5 |
 | Html | 110 | 0 | 13 | 1 |
-| Css | 55 | 11 | 13 | 1 |
 
 ## 源代码
 
@@ -32,8 +32,8 @@ x install ktop
 
 ## 发布
 
-- **最新版本**: `v0.7.10` (2026-11-28)
-- **最近提交**: 2026-11-27
+- **最新版本**: `v0.8.0` (2026-11-30)
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 17 个
 
 ## 流行度
@@ -42,40 +42,40 @@ x install ktop
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 75 · **开放 PR**: 0 · **已关闭 issue**: 90 · **开放 issue**: 8 · **提交数**: 209
+- **发布数**: 27 · **已合并 PR**: 75 · **开放 PR**: 0 · **已关闭 issue**: 90 · **开放 issue**: 8 · **提交数**: 221
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 14 | 3 | 0 | 18 | 3 | 66 |
-| last60d | 2026-09-30 | 14 | 3 | 0 | 18 | 3 | 76 |
-| 90d | 2026-08-31 | 14 | 3 | 0 | 18 | 3 | 76 |
-| last180d | 2026-06-02 | 14 | 4 | 0 | 18 | 3 | 77 |
-| 360d | 2025-12-04 | 18 | 26 | 0 | 42 | 4 | 95 |
-| last720d | 2024-12-09 | 20 | 57 | 0 | 66 | 4 | 134 |
+| 30d | 2026-10-31 | 15 | 3 | 0 | 18 | 3 | 78 |
+| last60d | 2026-10-01 | 15 | 3 | 0 | 18 | 3 | 88 |
+| 90d | 2026-09-01 | 15 | 3 | 0 | 18 | 3 | 88 |
+| last180d | 2026-06-03 | 15 | 4 | 0 | 18 | 3 | 89 |
+| 360d | 2025-12-05 | 19 | 26 | 0 | 42 | 4 | 107 |
+| last720d | 2024-12-10 | 21 | 57 | 0 | 66 | 4 | 146 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/checksums.txt) | 1.6 KiB | `other` |
-| [ktop_v0.7.10_darwin_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_darwin_amd64.tar.gz) | 11.6 MiB | `native/darwin/x64` |
-| [ktop_v0.7.10_darwin_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_darwin_arm64.tar.gz) | 10.5 MiB | `native/darwin/arm64` |
-| [ktop_v0.7.10_linux_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_linux_amd64.tar.gz) | 11.3 MiB | `native/linux/x64` |
-| [ktop_v0.7.10_linux_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_linux_arm64.tar.gz) | 9.9 MiB | `native/linux/arm64` |
-| [ktop_v0.7.10_linux_armv7.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_linux_armv7.tar.gz) | 10.7 MiB | `native/linux/arm` |
-| [ktop_v0.7.10_linux_riscv64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_linux_riscv64.tar.gz) | 10.5 MiB | `native/linux/riscv64` |
-| [ktop_v0.7.10_windows_amd64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_windows_amd64.zip) | 11.5 MiB | `native/win/x64` |
-| [ktop_v0.7.10_windows_arm64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/ktop_v0.7.10_windows_arm64.zip) | 10.0 MiB | `native/win/arm64` |
-| [kubectl-ktop_v0.7.10_darwin_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_darwin_amd64.tar.gz) | 11.6 MiB | `native/darwin/x64` |
-| [kubectl-ktop_v0.7.10_darwin_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_darwin_arm64.tar.gz) | 10.5 MiB | `native/darwin/arm64` |
-| [kubectl-ktop_v0.7.10_linux_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_amd64.tar.gz) | 11.3 MiB | `native/linux/x64` |
-| [kubectl-ktop_v0.7.10_linux_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_arm64.tar.gz) | 9.9 MiB | `native/linux/arm64` |
-| [kubectl-ktop_v0.7.10_linux_armv7.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_armv7.tar.gz) | 10.7 MiB | `native/linux/arm` |
-| [kubectl-ktop_v0.7.10_linux_riscv64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_riscv64.tar.gz) | 10.5 MiB | `native/linux/riscv64` |
-| [kubectl-ktop_v0.7.10_windows_amd64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_windows_amd64.zip) | 11.5 MiB | `native/win/x64` |
-| [kubectl-ktop_v0.7.10_windows_arm64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_windows_arm64.zip) | 10.0 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/checksums.txt) | 1.6 KiB | `other` |
+| [ktop_v0.8.0_darwin_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/ktop_v0.8.0_darwin_amd64.tar.gz) | 11.6 MiB | `native/darwin/x64` |
+| [ktop_v0.8.0_darwin_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/ktop_v0.8.0_darwin_arm64.tar.gz) | 10.5 MiB | `native/darwin/arm64` |
+| [ktop_v0.8.0_linux_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/ktop_v0.8.0_linux_amd64.tar.gz) | 11.3 MiB | `native/linux/x64` |
+| [ktop_v0.8.0_linux_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/ktop_v0.8.0_linux_arm64.tar.gz) | 10.0 MiB | `native/linux/arm64` |
+| [ktop_v0.8.0_linux_armv7.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/ktop_v0.8.0_linux_armv7.tar.gz) | 10.8 MiB | `native/linux/arm` |
+| [ktop_v0.8.0_linux_riscv64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/ktop_v0.8.0_linux_riscv64.tar.gz) | 10.6 MiB | `native/linux/riscv64` |
+| [ktop_v0.8.0_windows_amd64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/ktop_v0.8.0_windows_amd64.zip) | 11.6 MiB | `native/win/x64` |
+| [ktop_v0.8.0_windows_arm64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/ktop_v0.8.0_windows_arm64.zip) | 10.1 MiB | `native/win/arm64` |
+| [kubectl-ktop_v0.8.0_darwin_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_darwin_amd64.tar.gz) | 11.6 MiB | `native/darwin/x64` |
+| [kubectl-ktop_v0.8.0_darwin_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_darwin_arm64.tar.gz) | 10.5 MiB | `native/darwin/arm64` |
+| [kubectl-ktop_v0.8.0_linux_amd64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_linux_amd64.tar.gz) | 11.3 MiB | `native/linux/x64` |
+| [kubectl-ktop_v0.8.0_linux_arm64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_linux_arm64.tar.gz) | 10.0 MiB | `native/linux/arm64` |
+| [kubectl-ktop_v0.8.0_linux_armv7.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_linux_armv7.tar.gz) | 10.8 MiB | `native/linux/arm` |
+| [kubectl-ktop_v0.8.0_linux_riscv64.tar.gz](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_linux_riscv64.tar.gz) | 10.6 MiB | `native/linux/riscv64` |
+| [kubectl-ktop_v0.8.0_windows_amd64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_windows_amd64.zip) | 11.6 MiB | `native/win/x64` |
+| [kubectl-ktop_v0.8.0_windows_arm64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_windows_arm64.zip) | 10.1 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ ktop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:42:24Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:05:41Z._
