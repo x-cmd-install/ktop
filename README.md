@@ -38,22 +38,22 @@ Total: **53,293** lines of code across **213** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,122 · **Forks**: 25 · **Open issues**: 98 · **Contributors**: 6
+- **Stars**: 1,122 · **Forks**: 25 · **Open issues**: 99 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 75 · **Open PRs**: 0 · **Closed issues**: 90 · **Open issues**: 8 · **Commits**: 221
+- **Releases**: 27 · **Merged PRs**: 75 · **Open PRs**: 0 · **Closed issues**: 90 · **Open issues**: 9 · **Commits**: 221
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 15 | 3 | 0 | 18 | 3 | 78 |
-| last60d | 2026-10-01 | 15 | 3 | 0 | 18 | 3 | 88 |
-| 90d | 2026-09-01 | 15 | 3 | 0 | 18 | 3 | 88 |
-| last180d | 2026-06-03 | 15 | 4 | 0 | 18 | 3 | 89 |
-| 360d | 2025-12-05 | 19 | 26 | 0 | 42 | 4 | 107 |
-| last720d | 2024-12-10 | 21 | 57 | 0 | 66 | 4 | 146 |
+| 30d | 2026-11-01 | 15 | 3 | 0 | 18 | 4 | 78 |
+| last60d | 2026-10-02 | 15 | 3 | 0 | 18 | 4 | 88 |
+| 90d | 2026-09-02 | 15 | 3 | 0 | 18 | 4 | 88 |
+| last180d | 2026-06-04 | 15 | 4 | 0 | 18 | 4 | 89 |
+| 360d | 2025-12-06 | 19 | 25 | 0 | 41 | 5 | 107 |
+| last720d | 2024-12-11 | 21 | 57 | 0 | 66 | 5 | 146 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for ktop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:05:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:04:46Z._
