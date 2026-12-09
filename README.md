@@ -48,12 +48,12 @@ Total: **53,293** lines of code across **213** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 13 | 1 | 0 | 2 | 1 | 69 |
-| last60d | 2026-10-09 | 15 | 3 | 0 | 18 | 4 | 88 |
-| 90d | 2026-09-09 | 15 | 3 | 0 | 18 | 4 | 88 |
-| last180d | 2026-06-11 | 15 | 4 | 0 | 18 | 4 | 89 |
-| 360d | 2025-12-13 | 19 | 23 | 0 | 38 | 5 | 106 |
-| last720d | 2024-12-18 | 21 | 57 | 0 | 66 | 5 | 146 |
+| 30d | 2026-11-09 | 13 | 1 | 0 | 2 | 1 | 69 |
+| last60d | 2026-10-10 | 15 | 3 | 0 | 18 | 4 | 88 |
+| 90d | 2026-09-10 | 15 | 3 | 0 | 18 | 4 | 88 |
+| last180d | 2026-06-12 | 15 | 4 | 0 | 18 | 4 | 89 |
+| 360d | 2025-12-14 | 19 | 22 | 0 | 37 | 5 | 106 |
+| last720d | 2024-12-19 | 21 | 57 | 0 | 66 | 5 | 146 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for ktop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:20:29Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:37:42Z._
