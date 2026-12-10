@@ -48,12 +48,12 @@ Total: **53,293** lines of code across **213** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 13 | 1 | 0 | 2 | 1 | 69 |
-| last60d | 2026-10-10 | 15 | 3 | 0 | 18 | 4 | 88 |
-| 90d | 2026-09-10 | 15 | 3 | 0 | 18 | 4 | 88 |
-| last180d | 2026-06-12 | 15 | 4 | 0 | 18 | 4 | 89 |
-| 360d | 2025-12-14 | 19 | 22 | 0 | 37 | 5 | 106 |
-| last720d | 2024-12-19 | 21 | 57 | 0 | 66 | 5 | 146 |
+| 30d | 2026-11-10 | 13 | 1 | 0 | 2 | 1 | 69 |
+| last60d | 2026-10-11 | 15 | 3 | 0 | 18 | 4 | 88 |
+| 90d | 2026-09-11 | 15 | 3 | 0 | 18 | 4 | 88 |
+| last180d | 2026-06-13 | 15 | 4 | 0 | 18 | 4 | 89 |
+| 360d | 2025-12-15 | 19 | 22 | 0 | 37 | 5 | 106 |
+| last720d | 2024-12-20 | 21 | 57 | 0 | 66 | 5 | 146 |
 
 ## Release assets
 
@@ -77,6 +77,16 @@ Total: **53,293** lines of code across **213** files in the top 5 languages.
 | [kubectl-ktop_v0.8.0_windows_amd64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_windows_amd64.zip) | 11.6 MiB | `native/win/x64` |
 | [kubectl-ktop_v0.8.0_windows_arm64.zip](https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_windows_arm64.zip) | 10.1 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/ktop). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.8.0` | ✅ latest |
+| Void | `0.5.3` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.8.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ktop lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ktop` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +96,4 @@ Install metadata for ktop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:37:42Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:30:57Z._
