@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 12286889,
       "digest": "sha256:6464483e543703e9a9a0701fad89c33c6f6d5cbbf68730cdba3b5731384422ac",
-      "download_count": 7,
+      "download_count": 31,
       "created_at": "2026-12-15T03:52:30Z",
       "updated_at": "2026-12-15T03:52:32Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/ktop_v0.8.1_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 11128377,
       "digest": "sha256:72962fc4532a1a6a027df8f33a2d458cf11f1144ba4b0fb1fa35f13ffd4e92f4",
-      "download_count": 9,
+      "download_count": 35,
       "created_at": "2026-12-15T03:52:29Z",
       "updated_at": "2026-12-15T03:52:30Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/ktop_v0.8.1_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11995588,
       "digest": "sha256:51d27cac55b395d364e98087e965116358cd80c82bda218044e529cf37ef5c46",
-      "download_count": 63,
+      "download_count": 143,
       "created_at": "2026-12-15T03:52:29Z",
       "updated_at": "2026-12-15T03:52:30Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/ktop_v0.8.1_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 10560321,
       "digest": "sha256:746a31b39b7958b6534f6b1cb9755fa0b24583ac618472b51beb4881c29f7f0a",
-      "download_count": 14,
+      "download_count": 39,
       "created_at": "2026-12-15T03:52:28Z",
       "updated_at": "2026-12-15T03:52:28Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/ktop_v0.8.1_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 11373665,
       "digest": "sha256:a7edbbc9aebf179c521cabec0cfa58b22da19984a6e601d555218d91852ea3a2",
-      "download_count": 1,
+      "download_count": 23,
       "created_at": "2026-12-15T03:52:29Z",
       "updated_at": "2026-12-15T03:52:30Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/ktop_v0.8.1_linux_armv7.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 12222064,
       "digest": "sha256:c836993eedc42859309d7b45b8ac5a77ea5683fd0a8df2599ff35fbfb1fd922f",
-      "download_count": 6,
+      "download_count": 45,
       "created_at": "2026-12-15T03:52:27Z",
       "updated_at": "2026-12-15T03:52:28Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/ktop_v0.8.1_windows_amd64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 10617088,
       "digest": "sha256:e90047e47fc47ad8adb7179c612dff5cf97fa936d84a8370b464f58d5528e420",
-      "download_count": 5,
+      "download_count": 18,
       "created_at": "2026-12-15T03:52:27Z",
       "updated_at": "2026-12-15T03:52:29Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/ktop_v0.8.1_windows_arm64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 11128405,
       "digest": "sha256:9ce23b5dbe49710b9b7af29c4d02aad99df298b7c5850a71f53983df090eef52",
-      "download_count": 36,
+      "download_count": 45,
       "created_at": "2026-12-15T03:52:33Z",
       "updated_at": "2026-12-15T03:52:34Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/kubectl-ktop_v0.8.1_darwin_arm64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 11995623,
       "digest": "sha256:402f38c43b1a46c608c04c9ed2ca9f019fc0d5b62b50046afbfe6a0058b36a97",
-      "download_count": 136,
+      "download_count": 179,
       "created_at": "2026-12-15T03:52:32Z",
       "updated_at": "2026-12-15T03:52:33Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/kubectl-ktop_v0.8.1_linux_amd64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 10560338,
       "digest": "sha256:d16e741b09b4449b68f326a30fb5fd81798298bc2447bc5885287be876c694e2",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-15T03:52:32Z",
       "updated_at": "2026-12-15T03:52:32Z",
       "browser_download_url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/kubectl-ktop_v0.8.1_linux_arm64.tar.gz"
