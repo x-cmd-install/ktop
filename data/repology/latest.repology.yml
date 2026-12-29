@@ -25,7 +25,7 @@
 - repo: homebrew
   srcname: ktop
   visiblename: ktop
-  version: 0.8.0
+  version: 0.8.1
   origversion: null
   status: newest
   summary: Top-like tool for your Kubernetes clusters
@@ -99,14 +99,38 @@
     - ktop-debuginfo
     - ktop-debugsource
   visiblename: ktop
-  version: 0.8.0
-  origversion: 0.8.0-1.1
+  version: 0.8.1
+  origversion: 0.8.1-1.1
   status: newest
   summary: A top-like tool for your Kubernetes clusters
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
+- repo: vaur
+  srcname: ktop-bin
+  binname: ktop-bin
+  visiblename: ktop-bin
+  version: 0.5.3
+  origversion: 0.5.3-1
+  status: outdated
+  summary: A top-like tool for your Kubernetes cluster metrics
+  maintainers:
+    - dmdutra@aur
+  licenses:
+    - Apache-20
+- repo: vaur
+  srcname: ktop-git
+  binname: ktop-git
+  visiblename: ktop-git
+  version: 1.5.1b.r37.gd0c148b
+  origversion: 1.5.1b.r37.gd0c148b-1
+  status: rolling
+  summary: Make Persian EPUBs compatible to E-Readers such as Kindle
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - GPL3
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ktop
